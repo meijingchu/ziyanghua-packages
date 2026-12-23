@@ -1,6 +1,50 @@
 {
-  "syncedAt": "2026-12-23T16:13:46.214Z",
+  "syncedAt": "2026-12-23T16:14:14.623Z",
   "client": "1.24.0",
-  "count": 0,
-  "apps": []
+  "count": 2,
+  "apps": [
+    {
+      "id": "app_demo1",
+      "name": "图片压缩器",
+      "developer": "meijingchu",
+      "category": "效率工具",
+      "summary": "把图压小一点，画质基本看不出来",
+      "description": "支持批量拖入。",
+      "version": "1.2.0",
+      "notes": "修了几处崩溃",
+      "size": 108003328,
+      "url": "https://github.com/meijingchu/ziyanghua-packages/releases/download/packages/demo-1.2.0.exe",
+      "hosted": false,
+      "downloads": 12,
+      "createdAt": "2026-12-20T02:00:00.000Z",
+      "updatedAt": "2026-12-24T01:00:00.000Z",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "notes": "修了几处崩溃",
+          "size": 108003328,
+          "url": "x",
+          "at": "2026-12-24T01:00:00.000Z",
+          "downloads": 12
+        }
+      ]
+    },
+    {
+      "id": "app_demo2",
+      "name": "Notepad Lite",
+      "developer": "meijingchu",
+      "category": "开发工具",
+      "summary": "轻量记事本",
+      "description": "",
+      "version": "0.9.1",
+      "notes": "",
+      "size": 0,
+      "url": "",
+      "hosted": true,
+      "downloads": 0,
+      "createdAt": "2026-12-22T02:00:00.000Z",
+      "updatedAt": "2026-12-22T02:00:00.000Z",
+      "versions": []
+    }
+  ]
 }

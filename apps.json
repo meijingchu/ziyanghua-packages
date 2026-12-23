@@ -1,24 +1,6 @@
 {
-  "syncedAt": "2026-12-23T16:16:33.735Z",
+  "syncedAt": "2026-12-23T16:16:39.740Z",
   "client": "1.24.0",
-  "count": 1,
-  "apps": [
-    {
-      "id": "app_t1",
-      "name": "打包自检",
-      "developer": "meijingchu",
-      "category": "效率工具",
-      "summary": "自检用",
-      "description": "",
-      "version": "1.0.0",
-      "notes": "自检",
-      "size": 204800,
-      "url": "https://github.com/meijingchu/ziyanghua-packages/releases/download/packages/t.exe",
-      "hosted": false,
-      "downloads": 0,
-      "createdAt": "2026-12-24T00:00:00.000Z",
-      "updatedAt": "2026-12-24T00:00:00.000Z",
-      "versions": []
-    }
-  ]
+  "count": 0,
+  "apps": []
 }

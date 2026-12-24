@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-24T14:50:38.722Z",
-  "client": "1.26.6",
-  "count": 1,
+  "syncedAt": "2026-12-24T15:07:24.231Z",
+  "client": "1.26.7",
+  "count": 3,
   "apps": [
     {
       "id": "app_daa75ffe53de2558",
@@ -10,32 +10,88 @@
       "category": "系统工具",
       "summary": "几个人一起用的云端应用商店：上传、下载、自动更新一条龙",
       "description": "紫羊花是一个能几个人一起用的云端应用商店。你把自己做的软件传上来，别人打开就能看到、能下载、能更新，不用发文件、不用传网盘。\n\n【能干什么】\n· 上传即上架：填个名字、选个分类、贴个安装包地址，几秒钟就出现在商店首页\n· 自动更新：装了之后不用管，出新版本它自己后台下好、静默装好，下次打开就是新版\n· 安装包不占额度：安装包放 GitHub 免费仓库，云端只存名字、简介、图标这些轻量信息，长期用不花钱\n· 分类 + 搜索：固定分类栏，搜索结果按与关键词的匹配度从高到低排，不用翻半天\n· 我的下载 / 一键卸载：装过什么、有没有卸干净，一个页面全看清\n· 使用声明：每个应用都标清楚要不要联网、数据存在哪、是不是原创，下载前心里有数\n· 好友与分享：加好友、发消息、传文件，好东西直接甩给同事\n· 等级与称号：按发布数量、质量、评价自动升等级，攒徽章\n\n【适合谁】\n两三个人到十几个人的小团队，自己写的内部工具、脚本、小软件，想有个地方统一放着、统一更新。\n\n【说明】\n· 需要联网使用；账号、昵称、应用信息存在云端\n· 安装包本体托管在 GitHub，不占云端存储额度\n· 支持浅色 / 深色 / 跟随系统，界面大小 90%~125% 可调",
-      "version": "1.26.6",
-      "notes": "把「忘记密码」的正确做法写清楚了：以前反馈页还写着「没有找回功能」，其实早就能用邮箱验证码自助重置，不需要原密码；设置页「修改密码」里也加了直达重置窗的入口；注册和重置的密码提示改成跟真实规则一致",
-      "size": 88753191,
+      "version": "1.26.7",
+      "notes": "修了注册窗不显示「邮箱验证码」的问题（以前会让人以为不用验证码，填完提交被拦又找不到发送按钮）；设置页加了本月额度说明，写清楚额度用完是整站停服、不是某个功能不能用",
+      "size": 88754145,
       "url": "https://github.com/meijingchu/ziyanghua-packages/releases/download/packages/ziyanghua-latest.exe",
       "hosted": false,
       "rating": 0,
       "ratingCount": 0,
       "downloads": 1,
       "createdAt": "2026-12-24T13:52:06.139Z",
-      "updatedAt": "2026-12-24T14:50:39.088Z",
+      "updatedAt": "2026-12-24T15:07:24.549Z",
       "versions": [
+        {
+          "version": "1.26.7",
+          "notes": "修了注册窗不显示「邮箱验证码」的问题（以前会让人以为不用验证码，填完提交被拦又找不到发送按钮）；设置页加了本月额度说明，写清楚额度用完是整站停服、不是某个功能不能用",
+          "size": 88754145,
+          "url": "https://github.com/meijingchu/ziyanghua-packages/releases/download/packages/ziyanghua-latest.exe",
+          "at": "2026-12-24T15:07:24.549Z",
+          "downloads": 0
+        },
         {
           "version": "1.26.6",
           "notes": "把「忘记密码」的正确做法写清楚了：以前反馈页还写着「没有找回功能」，其实早就能用邮箱验证码自助重置，不需要原密码；设置页「修改密码」里也加了直达重置窗的入口；注册和重置的密码提示改成跟真实规则一致",
           "size": 88753191,
           "url": "https://github.com/meijingchu/ziyanghua-packages/releases/download/packages/ziyanghua-latest.exe",
           "at": "2026-12-24T14:50:39.088Z",
-          "downloads": 0
-        },
-        {
-          "version": "1.26.5",
-          "notes": "修了图标中间镂空的问题：鸭子旁边那只白绵羊、鸭子的白脸和眼镜片原来被当成白底抠成了透明，深色桌面看像破了个洞，现在全部恢复实心白；应用图标、窗口图标、顶栏 logo、桌面快捷方式一并换成修好的版本",
-          "size": 88752723,
-          "url": "https://github.com/meijingchu/ziyanghua-packages/releases/download/packages/ziyanghua-latest.exe",
-          "at": "2026-12-24T14:33:09.357Z",
           "downloads": 1
+        }
+      ]
+    },
+    {
+      "id": "app_b6846a91fefa34da",
+      "name": "AssetBridge_1.4.0_Max2025",
+      "developer": "Rar",
+      "category": "效率工具",
+      "summary": "3dmax一键导出覆盖",
+      "description": "吊的一笔",
+      "version": "1.4.0",
+      "notes": "",
+      "size": 0,
+      "url": "",
+      "hosted": true,
+      "rating": 0,
+      "ratingCount": 0,
+      "downloads": 0,
+      "createdAt": "2026-12-24T14:54:17.764Z",
+      "updatedAt": "2026-12-24T14:54:17.764Z",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "notes": "",
+          "size": 0,
+          "url": "",
+          "at": "2026-12-24T14:54:17.764Z",
+          "downloads": 0
+        }
+      ]
+    },
+    {
+      "id": "app_a55fe69fd729d053",
+      "name": "小羊截图",
+      "developer": "bailihanchan",
+      "category": "学习办公",
+      "summary": "",
+      "description": "强大的截图翻译软件",
+      "version": "1.0",
+      "notes": "",
+      "size": 0,
+      "url": "",
+      "hosted": true,
+      "rating": 0,
+      "ratingCount": 0,
+      "downloads": 0,
+      "createdAt": "2026-12-24T14:51:19.564Z",
+      "updatedAt": "2026-12-24T14:51:19.564Z",
+      "versions": [
+        {
+          "version": "1.0",
+          "notes": "",
+          "size": 0,
+          "url": "",
+          "at": "2026-12-24T14:51:19.564Z",
+          "downloads": 0
         }
       ]
     }

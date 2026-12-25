@@ -1,8 +1,44 @@
 {
-  "syncedAt": "2026-12-25T10:19:50.712Z",
-  "client": "1.30.1",
+  "syncedAt": "2026-12-25T17:08:24.720Z",
+  "client": "1.30.2",
   "count": 5,
   "apps": [
+    {
+      "id": "app_345d238056f9c19a",
+      "name": "UV接缝显示",
+      "developer": "bailihanchan",
+      "category": "学习办公",
+      "summary": "3dmaxUV接缝一键显示，可一键选中接缝边、检测缺硬边的接缝",
+      "description": "- **扫描几何识别接缝**：直接读模型顶点与贴图顶点数据，找出相邻面引用不同贴图顶点的棱边 —— 也就是当初拆开 UV 的接缝，不依赖 Unwrap UVW 修改器。\n- **视口覆盖线显示**：在模型上用线条标出 UV 接缝，独立样条对象 + XRay + 冻结，可编辑多边形 / 网格的点子层级下照常显示，不误选、不影响渲染。\n- **多选项可调**：贴图通道、重合容差、线条抬起量、线条颜色、连成连续线、实时刷新、锁定 / 解锁移动。\n- **缺硬边检测**：标出「UV 已断开、但两侧仍共用平滑组、没分出硬边缘」的边，并可一键拆分平滑组。\n- **选中接缝边**：直接把算出的接缝选成当前模型的边选区，方便顺着原接缝选边、加保护线或重做拓扑。\n- **版本适配**：插件版本无关，配套桌面端自动扫描本机所有 Max，在「设置」里选目标版本一键安装 / 卸载 / 启动。",
+      "version": "1.1",
+      "notes": "本次为问题修复版本，重点解决接缝覆盖线在模型平移、旋转、缩放后脱离模型表面、错位漂浮的问题；修复后接缝线始终贴合对应棱边，与模型边零误差对齐。\n\n### 本次修复\n\n**接缝线错位、漂浮在模型外侧**\n\n- **现象**：模型平移 / 旋转 / 缩放后，覆盖线偏离模型边缘，部分飘在模型外侧。\n- **原因**：坐标被二次变换 —— 接口返回的已是世界坐标，又重复乘算了一次对象变换矩阵，导致线条被额外平移、旋转。\n- **方案**：统一先读局部坐标，再一次性转世界坐标；法线同步做局部→世界换算。\n- **效果**：平移 + 旋转 30° 模型实测，端点与模型边误差为 **0**。",
+      "size": 0,
+      "url": "",
+      "hosted": true,
+      "rating": 0,
+      "ratingCount": 0,
+      "downloads": 0,
+      "createdAt": "2026-12-25T06:43:40.489Z",
+      "updatedAt": "2026-12-25T13:07:55.604Z",
+      "versions": [
+        {
+          "version": "1.1",
+          "notes": "本次为问题修复版本，重点解决接缝覆盖线在模型平移、旋转、缩放后脱离模型表面、错位漂浮的问题；修复后接缝线始终贴合对应棱边，与模型边零误差对齐。\n\n### 本次修复\n\n**接缝线错位、漂浮在模型外侧**\n\n- **现象**：模型平移 / 旋转 / 缩放后，覆盖线偏离模型边缘，部分飘在模型外侧。\n- **原因**：坐标被二次变换 —— 接口返回的已是世界坐标，又重复乘算了一次对象变换矩阵，导致线条被额外平移、旋转。\n- **方案**：统一先读局部坐标，再一次性转世界坐标；法线同步做局部→世界换算。\n- **效果**：平移 + 旋转 30° 模型实测，端点与模型边误差为 **0**。",
+          "size": 0,
+          "url": "",
+          "at": "2026-12-25T13:07:55.604Z",
+          "downloads": 0
+        },
+        {
+          "version": "1.0",
+          "notes": "",
+          "size": 0,
+          "url": "",
+          "at": "2026-12-25T06:43:40.489Z",
+          "downloads": 0
+        }
+      ]
+    },
     {
       "id": "app_daa75ffe53de2558",
       "name": "紫羊花",
@@ -15,9 +51,9 @@
       "size": 88543974,
       "url": "https://github.com/meijingchu/ziyanghua-packages/releases/download/packages/ziyanghua-latest.exe",
       "hosted": false,
-      "rating": 0,
-      "ratingCount": 0,
-      "downloads": 0,
+      "rating": 5,
+      "ratingCount": 1,
+      "downloads": 1,
       "createdAt": "2026-12-24T13:52:06.139Z",
       "updatedAt": "2026-12-25T10:19:50.911Z",
       "versions": [
@@ -27,7 +63,7 @@
           "size": 88543974,
           "url": "https://github.com/meijingchu/ziyanghua-packages/releases/download/packages/ziyanghua-latest.exe",
           "at": "2026-12-25T10:19:50.911Z",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "version": "1.30.0",
@@ -71,34 +107,6 @@
           "size": 0,
           "url": "",
           "at": "2026-12-24T14:54:17.764Z",
-          "downloads": 0
-        }
-      ]
-    },
-    {
-      "id": "app_345d238056f9c19a",
-      "name": "UV接缝显示",
-      "developer": "bailihanchan",
-      "category": "学习办公",
-      "summary": "3dmaxUV接缝一键显示",
-      "description": "3dmaxUV接缝一键显示",
-      "version": "1.0",
-      "notes": "",
-      "size": 0,
-      "url": "",
-      "hosted": true,
-      "rating": 0,
-      "ratingCount": 0,
-      "downloads": 0,
-      "createdAt": "2026-12-25T06:43:40.489Z",
-      "updatedAt": "2026-12-25T06:43:40.489Z",
-      "versions": [
-        {
-          "version": "1.0",
-          "notes": "",
-          "size": 0,
-          "url": "",
-          "at": "2026-12-25T06:43:40.489Z",
           "downloads": 0
         }
       ]
@@ -151,8 +159,8 @@
       "size": 0,
       "url": "",
       "hosted": true,
-      "rating": 3,
-      "ratingCount": 1,
+      "rating": 4,
+      "ratingCount": 2,
       "downloads": 4,
       "createdAt": "2026-12-24T15:09:05.246Z",
       "updatedAt": "2026-12-25T06:35:12.531Z",
